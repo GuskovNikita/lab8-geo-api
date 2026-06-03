@@ -1,0 +1,26 @@
+{
+  "name": "lab8-geo-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "start": "ts-node src/index.ts",
+  "build": "tsc"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@turf/turf": "^7.3.5",
+    "axios": "^1.17.0",
+    "dotenv": "^17.4.2",
+    "ngeohash": "^0.6.3",
+    "sharp": "^0.34.5",
+    "wellknown": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
